@@ -16,8 +16,8 @@ export interface DateItem {
 // Items mirror the netsci2026.com key-dates timeline; TBD where not decided yet.
 // Source for known dates: organising committee timeline + 6 Oct decisions.
 export const dates: DateItem[] = [
-  { short: 'OCT 9',     label: 'Call for contributions',            date: '9 October 2026',   done: false },
-  { short: 'NOV 15',    label: 'Satellite submission deadline',     date: '15 November 2026', done: false, highlight: true },
+  { short: 'OCT 9',     label: 'Call for contributions',            date: '9 October 2026',   done: true },
+  { short: 'NOV 15',    label: 'Satellite submission deadline',     date: '15 November 2026', done: true },
   { short: 'DEC 1',     label: 'Abstract submission deadline',      date: '1 December 2026', done: false },
   { short: 'DEC 15',    label: 'Satellite notification',            date: '15 December 2026', done: false },
   { short: 'JAN 15',    label: 'Abstract notification (talks & posters)', date: '15 January 2027', done: false },
