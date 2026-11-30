@@ -1,8 +1,60 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import ComingSoon from '../components/ui/ComingSoon.astro';
+import Prose from '../components/ui/Prose.tsx';
+import { u } from '../lib/url';
+
+const fees = [
+  { type: 'Students', early: '300 €', regular: '400 €' },
+  { type: 'Postdocs', early: '400 €', regular: '500 €' },
+  { type: 'Academic', early: '600 €', regular: '650 €' },
+  { type: 'Non-academic', early: '700 €', regular: '750 €' },
+  { type: 'Satellites / School, 1 day', early: '150 €', regular: '200 €' },
+  { type: 'Satellites / School, 1.5 days', early: '200 €', regular: '250 €' },
+];
 ---
 
-<PageLayout title="Registration" crumbs={[{ label: 'Home', href: '/' }, { label: 'Registration' }]}>
-  <ComingSoon note="Registration for NetSci 2027 will open soon. The early-bird registration deadline is 28 February 2027. Fees, what is included, and the cancellation policy will be published here." />
+<PageLayout
+  title="Registration"
+  lede="Registration for NetSci 2027 opens soon. Early-bird rates apply until 28 February 2027."
+  crumbs={[{ label: 'Home', href: '/' }, { label: 'Registration' }]}
+>
+  <h2 class="text-3xl mb-6">Registration fees</h2>
+  <div class="overflow-x-auto">
+    <table class="w-full max-w-3xl text-left border-collapse">
+      <thead>
+        <tr class="border-b-2 border-[#00008C] text-[#00008C]">
+          <th class="py-3 pr-4 font-semibold">Type</th>
+          <th class="py-3 px-4 font-semibold text-right">Early bird<br /><span class="text-xs font-normal text-[#66668F]">until 28 Feb 2027</span></th>
+          <th class="py-3 pl-4 font-semibold text-right">Regular</th>
+        </tr>
+      </thead>
+      <tbody>
+        {fees.map((f) => (
+          <tr class="border-b border-[#00008C]/15">
+            <td class="py-3 pr-4">{f.type}</td>
+            <td class="py-3 px-4 text-right font-mono">{f.early}</td>
+            <td class="py-3 pl-4 text-right font-mono">{f.regular}</td>
+          </tr>
+        ))}
+        <tr class="border-b border-[#00008C]/15">
+          <td class="py-3 pr-4">Conference banquet</td>
+          <td class="py-3 px-4 text-right font-mono text-[#66668F]">–</td>
+          <td class="py-3 pl-4 text-right font-mono">90 €</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="mt-10 max-w-3xl">
+    <Prose>
+      <p>
+        The registration link, what is included in the fees, and the cancellation policy will be
+        published here when registration opens.
+      </p>
+      <p>
+        Need financial support to attend? See the
+        <a href={u('/venue/grants')}>Open Arms travel grants</a>.
+      </p>
+    </Prose>
+  </div>
 </PageLayout>
