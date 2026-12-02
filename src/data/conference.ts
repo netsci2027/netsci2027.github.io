@@ -18,7 +18,7 @@ export interface DateItem {
 export const dates: DateItem[] = [
   { short: 'OCT 9',     label: 'Call for contributions',            date: '9 October 2026',   done: true },
   { short: 'NOV 15',    label: 'Satellite submission deadline',     date: '15 November 2026', done: true },
-  { short: 'DEC 1',     label: 'Abstract submission deadline',      date: '1 December 2026', done: false },
+  { short: 'DEC 15',    label: 'Abstract submission deadline (extended)', date: '15 December 2026', done: false, highlight: true },
   { short: 'DEC 15',    label: 'Satellite notification',            date: '15 December 2026', done: false },
   { short: 'JAN 15',    label: 'Abstract notification (talks & posters)', date: '15 January 2027', done: false },
   { short: 'FEB 28',    label: 'Early bird registration deadline',  date: '28 February 2027', done: false },
