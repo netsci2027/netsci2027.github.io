@@ -79,7 +79,7 @@ export const committees: CommitteeGroup[] = [
   { role: 'General Chairs & Local Organizers', members: [
     { name: 'Dirk Brockmann', affiliation: TUD, photo: '/people/dirk-brockmann.jpg' },
     { name: 'Franziska Derkum', affiliation: TUD, photo: '/people/franziska-derkum.jpg' },
-    { name: 'Philipp Hövel', affiliation: 'Saarland University' },
+    { name: 'Philipp Hövel', affiliation: 'Saarland University', photo: '/people/philipp-hovel.jpg' },
     { name: 'Thordis Kombrink', affiliation: TUD, photo: '/people/thordis-kombrink.jpg' },
     { name: 'Philipp Lorenz-Spreen', affiliation: TUD, photo: '/people/philipp-lorenz-spreen.jpg' },
   ]},
@@ -93,16 +93,16 @@ export const committees: CommitteeGroup[] = [
   { role: 'Poster Chairs', members: [
     { name: 'Jana Diesner', affiliation: 'Technical University of Munich', photo: '/people/jana-diesner.jpg' },
     { name: 'Marc Timme', affiliation: TUD },
-    { name: 'Diego Rybski', affiliation: 'Leibniz Institute of Ecological Urban and Regional Development (IÖR)' },
+    { name: 'Diego Rybski', affiliation: 'Leibniz Institute of Ecological Urban and Regional Development (IÖR)', photo: '/people/diego-rybski.jpg' },
   ]},
   { role: 'Satellite Chairs', members: [
     { name: 'Laura Alessandretti', affiliation: 'Technical University of Denmark' },
-    { name: 'Martin Hilbert', affiliation: 'University of California, Davis' },
+    { name: 'Martin Hilbert', affiliation: 'University of California, Davis', photo: '/people/martin-hilbert.jpg' },
     { name: 'Carlos Aguilar-Trigueros', affiliation: 'University of Jyväskylä' },
   ]},
   { role: 'Invited Speaker Chairs', members: [
     { name: 'Hiroki Sayama', affiliation: 'Binghamton University' },
-    { name: 'Diego Rybski', affiliation: 'Leibniz Institute of Ecological Urban and Regional Development (IÖR)' },
+    { name: 'Diego Rybski', affiliation: 'Leibniz Institute of Ecological Urban and Regional Development (IÖR)', photo: '/people/diego-rybski.jpg' },
     { name: 'Sune Lehmann', affiliation: 'Technical University of Denmark', photo: '/speakers/sune-lehmann.jpg' },
     { name: 'Eckehard Olbrich', affiliation: 'MPI for Mathematics in the Sciences, Leipzig', photo: '/people/eckehard-olbrich.jpg' },
   ]},
