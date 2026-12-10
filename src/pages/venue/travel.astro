@@ -1,6 +1,7 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
 import Prose from '../../components/ui/Prose.tsx';
+import { u } from '../../lib/url';
 ---
 
 <PageLayout
@@ -23,8 +24,9 @@ import Prose from '../../components/ui/Prose.tsx';
     </p>
     <h2>Getting around</h2>
     <p>
-      Dresden's trams and buses (DVB) cover the city. Directions to the venue will be added once the
-      location is announced.
+      Dresden's trams and buses (DVB) cover the city. Tram 10 runs from the main station
+      (Hauptbahnhof) and Bahnhof Mitte to the stop Messe Dresden, next to the conference venue,
+      the <a href={u('/venue')}>OSTRA-DOME</a>. See the venue page for directions.
     </p>
   </Prose>
 </PageLayout>

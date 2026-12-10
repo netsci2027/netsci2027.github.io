@@ -1,12 +1,68 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import ComingSoon from '../../components/ui/ComingSoon.astro';
+import Prose from '../../components/ui/Prose.tsx';
+import { u } from '../../lib/url';
+
+const fig = 'w-full rounded-xl object-cover';
+const cap = 'mt-2 text-xs text-[#66668F]';
 ---
 
 <PageLayout
   title="Conference Venue"
-  lede="NetSci 2027 takes place at a to-be-revealed location in Dresden, Germany."
+  lede="NetSci 2027 takes place at the OSTRA-DOME in Dresden, Germany."
   crumbs={[{ label: 'Home', href: '/' }, { label: 'Venue & Travel' }, { label: 'Conference Venue' }]}
 >
-  <ComingSoon note="The venue will be announced soon. Satellites and the school run on 17–18 May 2027, followed by the main conference from 18 to 21 May 2027." />
+  <figure class="mb-10">
+    <img src={u('/venue/ostra-dome-aerial.jpg')} alt="Aerial view of the OSTRA-DOME event grounds in Dresden at night" class={`${fig} aspect-[16/9]`} />
+    <figcaption class={cap}>The OSTRA-DOME event grounds. Photo: FIRST CLASS CONCEPT GmbH.</figcaption>
+  </figure>
+
+  <div class="grid lg:grid-cols-[1.4fr_1fr] gap-10">
+    <Prose>
+      <h2>OSTRA-DOME</h2>
+      <p>
+        The OSTRA-DOME is a modern event hall next to the Messe Dresden exhibition grounds, about five
+        minutes from the city centre. Satellites and the school run on 17–18 May 2027, followed by the
+        main conference from 18 to 21 May 2027.
+      </p>
+
+      <h2>How to get there</h2>
+      <ul>
+        <li>
+          <strong>From the main station (Dresden Hauptbahnhof) or Bahnhof Mitte:</strong> take tram 10
+          towards “Messe Dresden” and get off at the stop Messe Dresden.
+        </li>
+        <li>
+          <strong>From Dresden Airport:</strong> take the S-Bahn S2 towards “Pirna” and get off at
+          “Freiberger Straße”, then take tram 10 to Messe Dresden.
+        </li>
+      </ul>
+      <p>
+        More on reaching Dresden by air and rail: <a href={u('/venue/travel')}>Getting to Dresden</a>.
+      </p>
+    </Prose>
+
+    <aside class="space-y-6 h-fit">
+      <div class="bg-[#EEEEFF] text-[#171717] p-7">
+        <h2 class="font-display text-lg font-bold">Address</h2>
+        <p class="mt-2 text-sm leading-relaxed">
+          OSTRA-DOME<br />
+          Zur Messe 9A<br />
+          01067 Dresden, Germany
+        </p>
+        <a href="https://www.ostra-dome.de/" target="_blank" rel="noopener" class="mt-4 inline-block text-sm underline text-[#00008C]">ostra-dome.de</a>
+      </div>
+    </aside>
+  </div>
+
+  <div class="mt-10 grid sm:grid-cols-2 gap-4">
+    <figure>
+      <img src={u('/venue/ostra-dome-main-hall.jpg')} alt="The main hall set up with rows of seats facing a stage" class={`${fig} aspect-[16/9]`} loading="lazy" />
+      <figcaption class={cap}>Main hall. Photo: FIRST CLASS CONCEPT GmbH.</figcaption>
+    </figure>
+    <figure>
+      <img src={u('/venue/ostra-dome-conference-room.jpg')} alt="Conference room with rows of seats and a projection screen" class={`${fig} aspect-[16/9]`} loading="lazy" />
+      <figcaption class={cap}>Conference room. Photo: FIRST CLASS CONCEPT GmbH.</figcaption>
+    </figure>
+  </div>
 </PageLayout>

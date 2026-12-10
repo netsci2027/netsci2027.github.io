@@ -75,6 +75,6 @@ export interface TravelItem {
 
 export const travelItems: TravelItem[] = [
   { label: 'Direct flights', val: 'via DRS, BER, PRG and LEJ airports' },
-  { label: 'Venue',          val: 'To-be-revealed location in Dresden' },
-  { label: 'Getting around', val: 'Trams 3, 8, 11 stop at the venue' },
+  { label: 'Venue',          val: 'OSTRA-DOME, Zur Messe 9A, Dresden' },
+  { label: 'Getting around', val: 'Tram 10 to Messe Dresden' },
 ];
